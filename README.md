@@ -1,9 +1,11 @@
 <div align="center">
-  <img
-    src="./giordana-space.gif"
-    width="100%"
-    alt="Computador pixelado no espaço"
-  />
+
+<img
+  src="./giordana-space.gif"
+  width="100%"
+  alt="Computador espacial animado"
+/>
+
 </div>
 
 # Olá, eu sou a Giordana! 💜
