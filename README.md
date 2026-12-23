@@ -24,9 +24,8 @@ Sou **estudante de Ciência da Computação na Atitus Educação** e **Técnica 
 
 Tenho conhecimentos em **Java, Python, APIs REST, bancos de dados, lógica de programação, POO, estruturas de dados e regras de negócio**.
 
-Atualmente, atuo na área de **Programação da Produção na Nestlé**, desenvolvendo experiência com organização e validação de informações, análise de processos, identificação de inconsistências e resolução de problemas.
 
-Também conheço **HTML, CSS, JavaScript e React**, o que me ajuda a compreender a integração entre Front-end e Back-end.
+Também atuo com **HTML, CSS, JavaScript e React**, o que me ajuda a compreender a integração entre Front-end e Back-end.
 
 🎯 **Meu objetivo:** conquistar uma oportunidade em TI como **estagiária ou desenvolvedora júnior**.
 
