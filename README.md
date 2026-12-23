@@ -1,10 +1,12 @@
 <div align="center">
 
 <img
-  src="./Baixar giordana-space.gif"
+  src="./giordana-space.gif"
   width="100%"
   alt="Computador espacial animado"
 />
+
+</div>
 
 </div>
 
