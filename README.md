@@ -1,6 +1,10 @@
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/gio0000/gio0000/main/giordana-space.gif" width="100%" alt="Computador pixel art no espaço com brilho animado" />
+  <img
+    src="./giordana-space.gif"
+    width="100%"
+    alt="Computador pixelado no espaço"
+  />
+</div>
 
 # Olá, eu sou a Giordana! 💜
 
